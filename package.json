@@ -1,0 +1,15 @@
+{
+  "name": "blockchain-starter-pack",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/setup.mjs",
+    "compile": "npm --prefix hardhat run compile",
+    "test": "npm --prefix hardhat test",
+    "node": "npm --prefix hardhat run node",
+    "deploy": "npm --prefix hardhat run deploy",
+    "deploy:base-sepolia": "npm --prefix hardhat run deploy:base-sepolia",
+    "deploy:local": "npm --prefix hardhat run deploy:local",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build"
+  }
+}
