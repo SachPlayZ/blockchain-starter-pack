@@ -28,7 +28,7 @@ const FAUCETS: Record<number, string[]> = {
     "https://www.alchemy.com/faucets/ethereum-sepolia",
   ],
   84532: [
-    "https://base-sepolia-faucet-sooty.vercel.app",
+    "https://faucet-nsec.vercel.app",
     "https://portal.cdp.coinbase.com/products/faucet",
     "https://www.alchemy.com/faucets/base-sepolia",
   ],

@@ -48,7 +48,7 @@ npm install            # installs everything + creates the .env files
 ## Base Sepolia
 
 Same steps, different deploy command (and a Base Sepolia faucet, e.g.
-[ours](https://base-sepolia-faucet-sooty.vercel.app), [Coinbase](https://portal.cdp.coinbase.com/products/faucet) or [Alchemy](https://www.alchemy.com/faucets/base-sepolia)):
+[ours](https://faucet-nsec.vercel.app), [Coinbase](https://portal.cdp.coinbase.com/products/faucet) or [Alchemy](https://www.alchemy.com/faucets/base-sepolia)):
 
 ```bash
 npm run deploy:base-sepolia
